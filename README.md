@@ -50,7 +50,7 @@ flowchart TB
 
 ## Related
 
-[signal-intelligence-framework](https://github.com/mayanknext/signal-intelligence-framework) · [synthetic-to-validated](https://github.com/mayanknext/synthetic-to-validated) · [mayanktiwari.space](https://mayanktiwari.space)
+[synthetic-to-validated](https://github.com/mayanknext/synthetic-to-validated) · [mayanktiwari.space](https://mayanktiwari.space)
 
 ## License
 
